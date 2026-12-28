@@ -106,6 +106,88 @@ Speculative design; specifications, costs, and safety features are not verified.
 
 Concept illustration only; not a build-ready design or operational production system.
 
+## Expanded PHENX concept collection
+
+The following are creative visual explorations, not verified engineering plans or achieved capabilities. Prices, dimensions, safety claims and performance numbers in the artwork have not been validated.
+
+### Humanoid fabrication and companion design
+
+![Humanoid fabrication cell](21-humanoid-fabrication-cell.png)
+
+![Humanoid build process illustration](22-humanoid-build-process.png)
+
+![Genesis companion generation three concept](23-genesis-companion-gen3.png)
+
+![Genesis companion systems concept](24-genesis-companion-systems.png)
+
+### Advanced research and fabrication laboratory
+
+![Conceptual PHENX research and fabrication laboratory](25-advanced-research-fabrication-lab.png)
+
+### Foldable optical enclosure
+
+![Speculative optical camouflage enclosure](26-foldable-optical-enclosure-concept.png)
+
+![Optical projection enclosure visualization](27-optical-enclosure-visualization.png)
+
+An imagined optical illusion; not demonstrated invisibility or a validated personal safety device.
+
+### Genesis crystal bench (fictional wellness device)
+
+**Safety notice:** This illustration is science fiction, not a treatment, experimental protocol, or construction recommendation. The claimed age reversal, DNA repair and other health benefits have not been established. Do not build or use this device or follow the exposure schedules pictured. UV-C exposure can cause serious skin burns and eye injury. See [FDA ultraviolet radiation safety information](https://www.fda.gov/radiation-emitting-products/tanning/ultraviolet-uv-radiation).
+
+![Fictional crystal bench concept artwork](28-fictional-genesis-crystal-bench.png)
+
+### Chronos spacecraft
+
+![Science-fiction time and space travel spacecraft](29-chronos-space-time-ship.png)
+
+Faster-than-light or controlled time travel is not demonstrated technology.
+
+### Genesis planetary exploration and terraforming
+
+![Fictional planetary explorer safety system](30-genesis-planetary-explorer.png)
+
+![Speculative planetary terraforming concept](31-genesis-terraforming-concept.png)
+
+These are concept illustrations, not validated life support or feasible planetary-scale terraforming plans.
+
+### PHENX Vision
+
+![Speculative bionic smart contact lens](32-phenx-vision-contact-lens.png)
+
+Not a medical device or a demonstrated vision restoration treatment. Do not attempt to make, implant or wear an untested device.
+
+### Adaptive force field
+
+![Science-fiction adaptive force field illustration](33-guardian-force-field-concept.png)
+
+Not an operational or verified protection system.
+
+### Fictional Chi genome modification
+
+**Safety notice:** This is superhero-inspired science fiction, not a scientific or medical protocol. Genetic editing cannot confer gravity independence or human flight. The proposed mechanism and benefits have not been validated; do not attempt human gene editing based on this artwork.
+
+![Fictional Chi genome concept](34-fictional-chi-genome-concept.png)
+
+### UFO camper
+
+![Conceptual electric-lift saucer camper](35-ufo-camper-concept.png)
+
+Performance estimates are illustrative, not a certified aircraft or build-ready engineering design.
+
+### Phenxian symbolic language
+
+![Creative Phenxian symbolic language chart](36-phenxian-symbolic-language.png)
+
+A proposed creative symbol system and vocabulary, not an established natural language.
+
+### Phoenix Guardian cybersecurity briefing design
+
+![Historical cybersecurity briefing mockup](37-guardian-cyber-briefing-mockup.png)
+
+Archived visual mockup, not a live alert or verified vulnerability advisory. The pictured identifiers and status claims are unverified. For authoritative current information use [NIST NVD](https://nvd.nist.gov/) and [CISA Known Exploited Vulnerabilities](https://www.cisa.gov/known-exploited-vulnerabilities-catalog).
+
 ## Rights and contributions
 
 The repository's GPLv3 software license applies to the covered software source, not to these images. Third-party research references retain their respective rights and terms; no new license or authorship claim is made for them. Contributions and respectful discussion are welcome through the repository's issues and discussions.
