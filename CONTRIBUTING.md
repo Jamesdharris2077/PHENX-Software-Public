@@ -20,4 +20,4 @@ Be respectful, inclusive, and constructive. No harassment, hate speech, threats,
 - Add tests using fictional or synthetic data.
 - Improve clarity of scam-warning and privacy explanations.
 
-The public collection is experimental. No blanket open-source license has been assigned yet; respect any existing third-party licenses and submit only material you have the right to share.
+The public collection is experimental. Original PHENX source snapshots under `Source/` are licensed under [GNU GPL v3.0 only](LICENSE). Contributions to that original source should be compatible with GPL-3.0-only; respect third-party licenses and submit only material you have the right to share. Archived APKs and materials outside that source scope retain their existing terms.
