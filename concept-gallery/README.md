@@ -52,6 +52,60 @@ Reference: R. A. Bamford et al., *How to create an artificial magnetosphere for 
 
 Reference: J. L. Green et al., *A Future Mars Environment for Science and Exploration*, NASA Planetary Science Vision 2050 Workshop (2017), [presentation](https://www.lpi.usra.edu/V2050/presentations/Wednesday/6_8250_Green.pdf). See [NASA media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/).
 
+## Biology, robotics and campaign concept artwork
+
+These are supplied conceptual illustrations. The DNA diagrams are simplified educational representations, not personal genetic data. Medical and strength-enhancement scenes are fictional, not clinically validated interventions. The campaign portraits and diplomatic scene are illustrative, not documentary photographs, affiliations, endorsements, or evidence of meetings. The lab and robot illustrations do not establish that the depicted facilities or products exist or have been tested.
+
+### DNA variant outcomes
+
+![Illustration of same amino acid, changed amino acid, and early stop](11-dna-variant-outcomes.png)
+
+Simplified illustrations of synonymous, missense, and nonsense changes in coding sequences.
+
+### DNA base pair
+
+![Stylized DNA base pair](12-dna-base-pair.png)
+
+### Fictional strength enhancement
+
+![Fictional muscle, DNA, and anatomy comparison](13-fictional-strength-enhancement.png)
+
+### PHENX Israel Mission
+
+![Conceptual technology and humanitarian cooperation campaign](14-phenx-israel-mission-concept.png)
+
+An aspirational illustration of peaceful collaboration; no actual government partnership or endorsement is claimed.
+
+### PHENX global mission
+
+![Aspirational global innovation campaign](15-phenx-global-mission-vision.png)
+
+### Phoenix Guardian global digital campaign
+
+![Futuristic humanitarian technology campaign](16-phoenix-guardian-digital-campaign.png)
+
+### Phoenix Guardian invention lab
+
+![Imagined research laboratory](17-phoenix-guardian-invention-lab.png)
+
+### Community protection
+
+![Community support and safety concept](18-community-protection-concept.png)
+
+Independent civilian project; no law enforcement powers or affiliations are implied.
+
+### Genesis AI companion
+
+![Fictional humanoid robot and systems illustration](19-genesis-companion-concept.png)
+
+Speculative design; specifications, costs, and safety features are not verified.
+
+### Humanoid fabrication system
+
+![Fictional robot manufacturing facility](20-humanoid-fabrication-concept.png)
+
+Concept illustration only; not a build-ready design or operational production system.
+
 ## Rights and contributions
 
 The repository's GPLv3 software license applies to the covered software source, not to these images. Third-party research references retain their respective rights and terms; no new license or authorship claim is made for them. Contributions and respectful discussion are welcome through the repository's issues and discussions.
