@@ -188,6 +188,10 @@ A proposed creative symbol system and vocabulary, not an established natural lan
 
 Archived visual mockup, not a live alert or verified vulnerability advisory. The pictured identifiers and status claims are unverified. For authoritative current information use [NIST NVD](https://nvd.nist.gov/) and [CISA Known Exploited Vulnerabilities](https://www.cisa.gov/known-exploited-vulnerabilities-catalog).
 
+## PHENX portrait
+
+![User-supplied portrait photograph](38-phenx-portrait.jpg)
+
 ## Rights and contributions
 
 The repository's GPLv3 software license applies to the covered software source, not to these images. Third-party research references retain their respective rights and terms; no new license or authorship claim is made for them. Contributions and respectful discussion are welcome through the repository's issues and discussions.
