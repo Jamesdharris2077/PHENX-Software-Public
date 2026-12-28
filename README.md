@@ -6,6 +6,10 @@ Nine experimental Android apps and selected source code in one download.
 
 No GitHub account is required to download. Unzip the collection, read its README, and choose an app from the `APKs` folder.
 
+### [⬇ Download the complete public Android archive (17 APK files)](https://raw.githubusercontent.com/Jamesdharris2077/PHENX-Software-Public/main/PHENX-Public-Android-Archive.zip)
+
+Includes the nine current-public builds plus eight additional historical builds, including earlier Omnipotent and Phone Defense versions, Court Compass, and Phoenix Guardian. These are versions, not 17 distinct applications. Use the newest compatible version first; earlier versions may lack fixes. Archived binaries retain existing terms, and privacy-sensitive original builds remain private.
+
 ### Included apps
 
 | App | Purpose |
