@@ -1,0 +1,26 @@
+SHADOW COMMAND CENTER — Ubuntu Desktop v1.0.1
+
+Based on the original SHADOW Command Android v1.0 design:
+rotating four-arm spiral, command drafting, local planner, ChatGPT, Codex,
+defensive security resources, project links and real device vitals.
+
+INSTALL: Download shadow-command-desktop_1.0.1_all.deb. On Ubuntu, open
+the package in your package installer if available, or from Downloads run:
+  sudo apt install ./shadow-command-desktop_1.0.1_all.deb
+Then search Applications for "SHADOW Command Center". No administrator
+privileges are needed to run it. The dashboard opens in a Chrome app window when available, otherwise in your default browser.
+
+PORTABLE: Open SHADOW-Command-Center.html in a browser, without installation.
+It supports local drafts, clock, shortcuts and animation, but cannot read
+Linux CPU, memory, storage or battery without the Linux desktop edition.
+
+The installed version uses a Python standard-library web server bound to
+127.0.0.1:38471 (not the network). It reads /proc and /sys for local metrics
+and exits after ten minutes without requests. Browser notes stay local to
+that browser/origin; they are not encrypted. All external links open only
+when clicked. The dashboard is not itself an AI or remote terminal; ChatGPT
+and Codex use your existing login separately. No automatic messages,
+microphone access, monitoring of others, or scanning remote devices.
+The spiral is decorative.
+
+Uninstall with: sudo apt remove shadow-command-desktop
