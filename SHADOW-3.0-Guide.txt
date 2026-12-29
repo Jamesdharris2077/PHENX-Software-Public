@@ -1,0 +1,55 @@
+SHADOW 3.0 | PHENX offline assistant
+Ubuntu desktop • x86-64 • systemd user session
+
+Install
+Close SHADOW. In the folder with the downloaded package, run
+
+  sudo apt install ./shadow-command-desktop_3.0.0_amd64.deb
+  shadow-ai-setup
+
+Run the second command as yourself, without sudo. Allow 1 GiB of available
+space for setup. Each user downloads the AI into their own local account.
+If upgrading an active dashboard, log out and back in before relaunching.
+Open SHADOW Command Center from Applications. Chrome opens an app window
+when available. Otherwise the default browser opens a tab.
+
+Chat
+Type a message and press Enter. Shift+Enter inserts a line. Talk records
+up to 30 seconds of English with microphone permission. Stop, check the
+transcript and press Send. Enable Voice for spoken replies. Recording stops
+when you leave the tab. Dictation can make mistakes. The small offline
+model is intended for simple questions and short drafts. Check its answers.
+It has no web access or control over your files. Recent turns provide limited
+context. New chat or a page reload clears the in-memory conversation.
+Ask “How much free disk space do I have?” for a live reading.
+
+Privacy
+The app uses a loopback service on 127.0.0.1 port 38471. It closes after ten
+minutes without requests. Other local processes may reach the service.
+The Chat tab processes speech and text on this computer. No account or API
+key is required. Command and Today drafts remain in browser storage without
+encryption. External links and Copy & open ChatGPT are separate, optional
+actions. Do not enter passwords. No personal readings ship with the software.
+Hide readings masks the vitals panel for screen sharing. It does not hide
+answers in chat or the cleanup report.
+
+Storage and cleanup
+The home filesystem is queried every two seconds while the dashboard is
+active. Usage excludes reserved blocks from available capacity. Free space
+is what the current user can allocate. A lost connection clears the readings.
+Daily cleanup is OFF until enabled. Enabling schedules permanent emptying of
+all desktop Trash accessible to your account, including recent items, and
+removal of thumbnail and pip HTTP cache files unused for 30 days. It runs
+at noon local time via systemd, including a catch-up after missed runs. It can
+run when the dashboard is closed. Disable via Daily cleanup before uninstalling.
+The reported net free space change includes concurrent activity on the disk.
+
+Components
+Setup downloads checksum-verified llama.cpp b13792 (ggml-org), SmolLM2
+360M Instruct Q4_K_M (Hugging Face TB, quantized by bartowski), Vosk 0.3.45
+and the Vosk small US English 0.15 model. eSpeak NG generates voice output.
+See the setup script for upstream sources. Models are separate from the deb.
+
+To remove the system package, turn off cleanup first and run
+  sudo apt remove shadow-command-desktop
+Local model data stays under ~/.local/share/shadow-ai. Browser drafts persist.
