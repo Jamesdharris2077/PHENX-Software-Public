@@ -1,0 +1,30 @@
+SHADOW 2.0 • PHENX Command Center for Ubuntu
+
+Install or upgrade
+Close the previous dashboard. From the folder containing the downloaded installer, run
+
+  sudo apt install ./shadow-command-desktop_2.0.0_all.deb
+
+If upgrading a running instance, log out and back in before opening SHADOW.
+Find SHADOW Command Center in Applications. Chrome opens a dedicated app window
+when installed. Other browsers open the page in a standard tab.
+
+Using the workspace
+Press / to focus the editor and Ctrl+S to save. Command and Today keep
+separate drafts. Research, Code and Inbox prepare prompts. Copy & open ChatGPT
+copies your text and opens ChatGPT. Review, paste and send it there yourself.
+No AI model runs locally. External tools use their own accounts and permissions.
+
+The rotating graphic is decorative. Pause it with the header control.
+The CPU chart fills over one minute at two-second intervals. Storage shows
+filesystem usage and space available to your account. Below 5 GiB free the
+display turns amber. Network status reports an active interface only.
+
+Privacy
+The local server listens on 127.0.0.1 port 38471. It reads Linux system metrics
+and stops after 10 minutes without requests. Relaunch SHADOW to reconnect.
+Drafts are unencrypted browser data. Use the same profile to keep existing
+drafts. Clearing site data removes them. Avoid putting secrets in drafts.
+The installer contains no saved drafts, browser profile or account credentials.
+
+Remove the system package with sudo apt remove shadow-command-desktop
