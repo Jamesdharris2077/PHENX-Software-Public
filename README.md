@@ -2,6 +2,12 @@
 
 Nine experimental Android apps and selected source code in one download.
 
+## [Download SHADOW 3.0 Android Public (APK)](SHADOW-Command-3.0-Android-Public.apk)
+
+New standalone Android edition based on SHADOW 3.0 for Ubuntu. [Installation and privacy guide](SHADOW-3.0-Android-Guide.md). This new build is separate from the archived ZIPs; it does not replace the original SHADOW APK.
+
+[Browse the PHENX visual concept gallery](concept-gallery/README.md) — illustrations, speculative designs, and credited research references.
+
 ## [⬇ Download the PHENX collection (ZIP)](https://raw.githubusercontent.com/Jamesdharris2077/PHENX-Software-Public/main/PHENX-Public-Software-Collection.zip)
 
 No GitHub account is required to download. Unzip the collection, read its README, and choose an app from the `APKs` folder.
